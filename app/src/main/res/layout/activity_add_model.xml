@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layout_marginTop="150dp"
+    android:padding="16dp">
+
+    <!-- MODEL NAME INPUT -->
+    <EditText
+        android:id="@+id/etModelName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Model Name"
+        android:textColor="@color/white"
+        android:textColorHint="#888888" />
+
+    <!-- PICK GLB BUTTON -->
+    <Button
+        android:id="@+id/btnPickGlb"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pick GLB File"
+        android:layout_marginTop="16dp"/>
+
+    <!-- SAVE BUTTON -->
+    <Button
+        android:id="@+id/btnSaveModel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save Model"
+        android:layout_marginTop="16dp"/>
+
+</LinearLayout>
